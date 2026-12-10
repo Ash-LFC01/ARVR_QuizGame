@@ -171,5 +171,5 @@ Packages/packages-lock.json linguist-generated
 LightingData.asset     binary
 
 # Exclude imported/third-party folders from GitHub language stats
-Assets/TextMesh\ Pro/** linguist-vendored
+Assets/TextMesh?Pro/** linguist-vendored
 Assets/Plugins/** linguist-vendored
