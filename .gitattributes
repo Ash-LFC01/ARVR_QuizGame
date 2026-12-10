@@ -169,3 +169,7 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Exclude imported/third-party folders from GitHub language stats
+Assets/TextMesh\ Pro/** linguist-vendored
+Assets/Plugins/** linguist-vendored
